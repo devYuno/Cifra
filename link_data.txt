@@ -1,0 +1,3 @@
+Para rodar este script é necessário fazer o download do Cifar 10. Link abaixo.
+
+https://www.kaggle.com/c/cifar-10/
